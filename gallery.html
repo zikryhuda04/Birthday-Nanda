@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Our Memories ❤️</h1>
+
+<img id="photo" src="img/foto1.jpg" width="350">
+
+<br><br>
+
+<button onclick="prev()">⬅</button>
+
+<button onclick="next()">➡</button>
+
+</div>
+
+<script>
+
+let foto=[
+
+"img/foto1.jpg",
+
+"img/foto2.jpg",
+
+"img/foto3.jpg",
+
+"img/foto4.jpg",
+
+"img/foto5.jpg"
+
+];
+
+let i=0;
+
+function next(){
+
+i++;
+
+if(i>=foto.length)i=0;
+
+document.getElementById("photo").src=foto[i];
+
+}
+
+function prev(){
+
+i--;
+
+if(i<0)i=foto.length-1;
+
+document.getElementById("photo").src=foto[i];
+
+}
+
+</script>
+
+</body>
+
+</html>
